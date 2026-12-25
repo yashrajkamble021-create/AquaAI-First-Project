@@ -1,17 +1,26 @@
-print("Welcome to AquaAI!")
 
-ph = 7.2
-temperature = 26
-dissolved_oxygen = 6.5
+print("================================")
+print("       AQUAAI MONITOR")
+print("================================")
 
-print("Water Quality Report")
-print("pH:", ph)
-print("Temperature:", temperature)
-print("Dissolved Oxygen:", dissolved_oxygen)
+# Get readings
+ph = float(input("Enter pH value: "))
+temperature = float(input("Enter temperature (C): "))
+oxygen = float(input("Enter dissolved oxygen (mg/L): "))
+
+print("\n----- WATER QUALITY REPORT -----")
 
 if 6.5 <= ph <= 8.5:
-    print("pH is within the basic screening range.")
+    print("pH: Within screening range")
 else:
-    print("pH is outside the basic screening range.")
+    print("pH: Outside screening range")
 
-print("AquaAI test completed!")
+print("Temperature:", temperature, "C")
+
+if oxygen >= 5:
+    print("Dissolved Oxygen: Good")
+else:
+    print("Dissolved Oxygen: Low")
+
+print("--------------------------------")
+print("AquaAI analysis completed!")
